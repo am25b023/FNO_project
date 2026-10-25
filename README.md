@@ -1,2 +1,2 @@
 # FNO_project
-Hybrid FNO for composite mechanics and microstructures
+Engineering a hybrid FNO framework in PyTorch combining spectral convolutions, spatial skip paths, and an analytical Green’s Operator in the frequency domain to enforce mechanical equilibrium via the Lippmann-Schwinger equation. Systematically optimizing training workflows through learning rate scheduling, anisotropic mode tuning, and architectural modifications to resolve high-gradient stress fields in complex, elongated microstructures. In addition, integrating an experimental cross-modal audio-visual component involving music audio mixing and sound composition mapped to microstructural data.
